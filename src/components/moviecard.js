@@ -8,9 +8,8 @@ const MovieCard = ({ movie }) => {
 				<div className="card h-100 shadow-sm movie-card">
 					<img 
 						src={movie.posterURL}
-						className="card-img-top"
+						className="card-img-top poster-img"
 						alt={movie.title}
-						style={{ height: '400px', objectFit: 'cover' }}
 					/>
 					<div className="card-body d-flex flex-column">
 						<h5 className="card-title">{movie.title}</h5>
