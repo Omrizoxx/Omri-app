@@ -53,7 +53,7 @@ const Footer = () => {
                     <div className="row align-items-center">
                         <div className="col-md-6">
                             <p className="copyright mb-0">
-                                © 2024 Movie App. All rights reserved.
+                                © 2025 OMRI App. All rights reserved.
                             </p>
                         </div>
                         <div className="col-md-6 text-md-end">

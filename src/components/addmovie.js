@@ -5,7 +5,8 @@ const AddMovie = ({ onAddMovie }) => {
         title: '',
         description: '',
         posterURL: '',
-        rating: ''
+        rating: '',
+        trailerURL: ''
     });
 
     const handleChange = (e) => {
@@ -17,6 +18,7 @@ const AddMovie = ({ onAddMovie }) => {
         e.preventDefault();
         if (newMovie.title && newMovie.description && newMovie.posterURL && newMovie.rating) {
             onAddMovie({
+                id: Date.now(),
                 ...newMovie,
                 rating: parseFloat(newMovie.rating)
             });
@@ -24,7 +26,8 @@ const AddMovie = ({ onAddMovie }) => {
                 title: '',
                 description: '',
                 posterURL: '',
-                rating: ''
+                rating: '',
+                trailerURL: ''
             });
         }
     };
@@ -82,6 +85,16 @@ const AddMovie = ({ onAddMovie }) => {
                         />
                     </div>
                     <div className="col-md-8">
+                        <input
+                            type="url"
+                            className="form-control"
+                            name="trailerURL"
+                            value={newMovie.trailerURL}
+                            onChange={handleChange}
+                            placeholder="Trailer URL (YouTube)"
+                        />
+                    </div>
+                    <div className="col-12">
                         <button type="submit" className="btn btn-success">
                             Add Movie
                         </button>
